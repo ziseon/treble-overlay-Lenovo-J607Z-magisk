@@ -1,0 +1,6 @@
+id=lenovo-j607z-overlay
+name=Hardware Overlay for Lenovo J607Z
+version=v1
+versionCode=1
+author=author
+description=Adds hardware-specific configurations to improve GSI compatibility.
